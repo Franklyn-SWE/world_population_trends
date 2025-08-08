@@ -1,4 +1,5 @@
-# World Population Trends
+
+![Power BI Dashboard](images/powebi_dashboard.png)
 
 This Power BI project visualizes global population trends over time using various interactive charts and dashboards. It provides insights into population growth, regional differences, and key demographic changes worldwide.
 
